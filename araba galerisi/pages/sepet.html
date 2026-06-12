@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sepetim | YBS Auto</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <a href="../index.html">YBS<span>AUTO</span></a>
+        </div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="../index.html">Ana Sayfa</a></li>
+                <li><a href="urunler.html">Araçlarımız</a></li>
+                <li><a href="sepet.html" class="active">Sepetim</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="cart-main">
+        <h2>Alışveriş / Karşılaştırma Sepetiniz</h2>
+        
+        <div class="cart-container">
+            <div id="sepet-listesi" class="cart-list">
+                </div>
+            
+            <div class="cart-summary">
+                <h3>Sepet Özeti</h3>
+                <div class="summary-row">
+                    <span>Toplam Seçilen Araç:</span>
+                    <span id="toplam-adet">0</span>
+                </div>
+                <div class="summary-row">
+                    <span>Toplam Fiyat:</span>
+                    <span id="toplam-fiyat">0 TL</span>
+                </div>
+                <button class="btn-checkout" onclick="sepetiOnayla()">Siparişi / Teklifi Tamamla</button>
+                <button class="btn-clear" onclick="sepetiTemizle()">Sepeti Boşalt</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 YBS Auto - Tüm Hakları Saklıdır. | Ödev Projesi</p>
+    </footer>
+
+    <script src="../js/myscript.js"></script>
+</body>
+</html>

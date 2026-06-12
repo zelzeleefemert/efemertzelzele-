@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Araçlarımız | YBS Auto</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <a href="../index.html">YBS<span>AUTO</span></a>
+        </div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="../index.html">Ana Sayfa</a></li>
+                <li><a href="urunler.html" class="active">Araçlarımız</a></li>
+                <li><a href="sepet.html">Sepetim</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="products-main">
+        <h2 class="page-title">Satıştaki Araçlarımız</h2>
+        
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-img-box">
+                    <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?q=80&w=600&auto=format&fit=crop" alt="Mercedes">
+                </div>
+                <div class="product-info">
+                    <h3>YBS Elegance C200</h3>
+                    <p class="price">2.450.000 TL</p>
+                    <p class="desc">2023 Model, Benzin/Hibrit, Otomatik Vites, Cam Tavan.</p>
+                    <div class="card-buttons">
+                        <a href="urun-detay.html" class="btn-detail">İncele</a>
+                        <button class="btn-add-cart" onclick="sepeteEkle('YBS Elegance C200', 2450000)">Sepete Ekle</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img-box">
+                    <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?q=80&w=600&auto=format&fit=crop" alt="BMW">
+                </div>
+                <div class="product-info">
+                    <h3>YBS Sport G20</h3>
+                    <p class="price">2.150.000 TL</p>
+                    <p class="desc">2022 Model, M Sport Paket, Hatasız Boyasız, 35.000 km.</p>
+                    <div class="card-buttons">
+                        <a href="urun-detay.html" class="btn-detail">İncele</a>
+                        <button class="btn-add-cart" onclick="sepeteEkle('YBS Sport G20', 2150000)">Sepete Ekle</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img-box">
+                    <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?q=80&w=600&auto=format&fit=crop" alt="SUV">
+                </div>
+                <div class="product-info">
+                    <h3>YBS Terrain SUV 4x4</h3>
+                    <p class="price">1.950.000 TL</p>
+                    <p class="desc">2023 Model, Dizel Otomatik, Koltuk Isıtma, Hayalet Ekran.</p>
+                    <div class="card-buttons">
+                        <a href="urun-detay.html" class="btn-detail">İncele</a>
+                        <button class="btn-add-cart" onclick="sepeteEkle('YBS Terrain SUV 4x4', 1950000)">Sepete Ekle</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 YBS Auto - Tüm Hakları Saklıdır. | Ödev Projesi</p>
+    </footer>
+
+    <script src="../js/myscript.js"></script>
+</body>
+</html>

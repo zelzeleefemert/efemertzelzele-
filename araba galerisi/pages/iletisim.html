@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim | YBS Auto</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <a href="../index.html">YBS<span>AUTO</span></a>
+        </div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="../index.html">Ana Sayfa</a></li>
+                <li><a href="urunler.html">Araçlarımız</a></li>
+                <li><a href="sepet.html">Sepetim</a></li>
+                <li><a href="iletisim.html" class="active">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contact-main">
+        <h2>Bizimle İletişime Geçin</h2>
+        <p>Araçlarımız hakkında detaylı bilgi ve teklif almak için formu doldurabilirsiniz.</p>
+
+        <div class="contact-container">
+            <form id="contact-form" onsubmit="formKontrol(event)">
+                <div class="form-group">
+                    <label for="adsoyad">Adınız Soyadınız:</label>
+                    <input type="text" id="adsoyad" required placeholder="Adınızı yazınız...">
+                </div>
+                <div class="form-group">
+                    <label for="email">E-posta Adresiniz:</label>
+                    <input type="email" id="email" required placeholder="E-posta adresinizi yazınız...">
+                </div>
+                <div class="form-group">
+                    <label for="mesaj">Mesajınız / Teklifiniz:</label>
+                    <textarea id="mesaj" rows="5" required placeholder="Mesajınızı buraya yazınız..."></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Gönder</button>
+            </form>
+
+            <div class="contact-info">
+                <h3>İletişim Bilgileri</h3>
+                <p><strong>Adres:</strong> Galericiler Sitesi, YBS Blok No: 12 Merkez / Düzce</p>
+                <p><strong>Telefon:</strong> +90 (380) 555 12 34</p>
+                <p><strong>E-posta:</strong> destek@ybsauto.com</p>
+                <div class="mock-map">
+                    <p>🗺️ Google Maps Simülasyonu (Merkez Ofis)</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 YBS Auto - Tüm Hakları Saklıdır. | Ödev Projesi</p>
+    </footer>
+
+    <script src="../js/myscript.js"></script>
+</body>
+</html>
